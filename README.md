@@ -1,8 +1,8 @@
 # nextline-web
 
 [![npm](https://img.shields.io/npm/v/nextline-web)](https://www.npmjs.com/package/nextline-web)
-[![Unit tests](https://github.com/simonsobs/nextline-web/actions/workflows/unit-test.yml/badge.svg)](https://github.com/simonsobs/nextline-web/actions/workflows/unit-test.yml)
-[![Test Status](https://github.com/simonsobs/nextline-web/actions/workflows/type-check.yml/badge.svg)](https://github.com/simonsobs/nextline-web/actions/workflows/type-check.yml)
+[![Unit tests](https://github.com/nextline-dev/nextline-web/actions/workflows/unit-test.yml/badge.svg)](https://github.com/nextline-dev/nextline-web/actions/workflows/unit-test.yml)
+[![Test Status](https://github.com/nextline-dev/nextline-web/actions/workflows/type-check.yml/badge.svg)](https://github.com/nextline-dev/nextline-web/actions/workflows/type-check.yml)
 
 _Web frontend for Nextline._
 
@@ -11,10 +11,6 @@ remotely from the browser.
 
 The backend API is provided by separate packages (e.g.,
 [nextline-graphql](https://pypi.org/project/nextline-graphql)).
-
-## Screenshot
-
-![Screenshot](screenshot.png)
 
 ## How to run the Nextline frontend web app
 
@@ -25,7 +21,7 @@ server](https://github.com/nextline-dev/nextline-graphql).
 ### As a Docker container
 
 Docker images of the Nextline frontend web app are created as
-[ghcr.io/simonsobs/nextline-web](https://github.com/simonsobs/nextline-web/pkgs/container/nextline-web).
+[ghcr.io/nextline-dev/nextline-web](https://github.com/nextline-dev/nextline-web/pkgs/container/nextline-web).
 
 #### Environment variables in the container
 
@@ -45,7 +41,7 @@ For example, if you are to run the web app at the port `8080` with the path
 `/nextline/` and use the GraphQL API server at `http://localhost:5000/graphql` as the name `API 1`, you can do so with the following command.
 
 ```bash
-docker run -p 8080:80 -e PUBLIC_PATH=/nextline/ -e API_HTTP=http://localhost:5000/graphql -e API_NAME="API 1" ghcr.io/simonsobs/nextline-web
+docker run -p 8080:80 -e PUBLIC_PATH=/nextline/ -e API_HTTP=http://localhost:5000/graphql -e API_NAME="API 1" ghcr.io/nextline-dev/nextline-web
 ```
 
 If you are on the `localhost`, the web app is running at <http://localhost:8080/nextline/>.
